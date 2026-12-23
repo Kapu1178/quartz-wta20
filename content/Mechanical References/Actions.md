@@ -14,7 +14,7 @@ An "action" is specifically something performed by a character that may have an 
 These actions require no roll unless there is a complication such as a high stress situation.
 * Stand up from the ground when not being hindered.
 * Start a vehicle.
-* Move a certain distance (see [[Movement]]), characters may move half their running distance and perform another action without penalty.
+* Move a certain distance (see [[#Movement]]), characters may move half their running distance and perform another action without penalty.
 * Engaging in normal speech, writing a note, typing, or texting that could occur in a few seconds. If trying to convey detailed instructions, persuade someone, or make an artistic performance, a roll is likely required.
 * Grabbing readily available items or taking out instruments. Stored, bulky, delicate, or intricate items may take a roll or multiple turns to deploy.
 
